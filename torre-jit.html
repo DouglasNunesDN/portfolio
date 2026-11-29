@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torre de Controle Logística JIT | Douglas Nunes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+
+    <!-- TOPO / NAVEGAÇÃO -->
+    <header class="bg-slate-900 border-b border-slate-800 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+                <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-blue-400">Protótipo 01 • Supply Chain Automotivo</span>
+                </div>
+                <h1 class="text-xl md:text-2xl font-extrabold text-white mt-0.5">Torre de Controle Logística — Fluxo JIT / JIS</h1>
+            </div>
+            <div class="flex items-center gap-3">
+                <button onclick="resetarDados()" class="px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-300 border border-slate-700 transition">
+                    Resetar Simulação
+                </button>
+                <a href="index.html" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-xs font-semibold text-white transition">
+                    ← Voltar ao Portfólio
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-8 space-y-8">
+
+        <!-- KPI CARDS (BI EM TEMPO REAL) -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-slate-900/90 border border-slate-800 p-5 rounded-xl">
+                <p class="text-xs font-semibold uppercase text-slate-400">OTIF (Entregas no Prazo)</p>
+                <div class="flex items-end justify-between mt-2">
+                    <p id="kpi-otif" class="text-3xl font-extrabold text-emerald-400">0%</p>
+                    <span class="text-xs text-slate-500">Meta: ≥ 95%</span>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/90 border border-slate-800 p-5 rounded-xl">
+                <p class="text-xs font-semibold uppercase text-slate-400">Tempo Médio Doca (Dock-to-Stock)</p>
+                <div class="flex items-end justify-between mt-2">
+                    <p id="kpi-tempo" class="text-3xl font-extrabold text-blue-400">0 min</p>
+                    <span class="text-xs text-slate-500">Meta: ≤ 45 min</span>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/90 border border-slate-800 p-5 rounded-xl">
+                <p class="text-xs font-semibold uppercase text-slate-400">Veículos em Operação</p>
+                <div class="flex items-end justify-between mt-2">
+                    <p id="kpi-ativos" class="text-3xl font-extrabold text-white">0</p>
+                    <span class="text-xs text-slate-500">Pátio + Docas</span>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/90 border border-rose-900/50 p-5 rounded-xl">
+                <p class="text-xs font-semibold uppercase text-rose-400">Alertas Críticos (Risco Linha)</p>
+                <div class="flex items-end justify-between mt-2">
+                    <p id="kpi-criticos" class="text-3xl font-extrabold text-rose-500">0</p>
+                    <span class="text-xs text-rose-400/80">Atraso > 30 min</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- GRÁFICOS ANALÍTICOS + FORMULÁRIO DE CHECK-IN -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <!-- FORMULÁRIO OPERACIONAL (ADS) -->
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-xl">
+                <h2 class="text-base font-bold text-white mb-1">Novo Check-in de Portaria (JIT)</h2>
+                <p class="text-xs text-slate-400 mb-4">Simule a chegada de uma carreta na planta.</p>
+
+                <form id="checkin-form" class="space-y-3 text-sm">
+                    <div>
+                        <label class="block text-xs font-medium text-slate-400 mb-1">Transportadora</label>
+                        <select id="transportadora" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white focus:outline-none focus:border-blue-500">
+                            <option value="TransAuto Logística">TransAuto Logística</option>
+                            <option value="Expresso Rodoviário SP">Expresso Rodoviário SP</option>
+                            <option value="CargoLine Supply">CargoLine Supply</option>
+                            <option value="FastTrack Cargas">FastTrack Cargas</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-medium text-slate-400 mb-1">Componente / Conjunto (JIS)</label>
+                        <input type="text" id="componente" required placeholder="Ex: Bancos Dianteiros, Eixo Traseiro..." class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white focus:outline-none focus:border-blue-500">
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-medium text-slate-400 mb-1">Doca Destino</label>
+                            <select id="doca" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white">
+                                <option value="Doca 01 (Estamparia)">Doca 01</option>
+                                <option value="Doca 02 (Montagem Final)">Doca 02</option>
+                                <option value="Doca 03 (Powertrain)">Doca 03</option>
+                                <option value="Doca 04 (Sequenciado)">Doca 04</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-slate-400 mb-1">Atraso na Janela (min)</label>
+                            <input type="number" id="atraso" value="0" min="0" max="240" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full mt-2 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold transition">
+                        + Registrar Entrada no Pátio
+                    </button>
+                </form>
+            </div>
+
+            <!-- GRÁFICO DE PERFORMANCE POR TRANSPORTADORA -->
+            <div class="lg:col-span-2 bg-slate-900 border border-slate-800 p-6 rounded-xl flex flex-col justify-between">
+                <div>
+                    <h2 class="text-base font-bold text-white mb-1">Performance de Pontualidade por Transportadora</h2>
+                    <p class="text-xs text-slate-400 mb-4">Comparativo dinâmico de entregas dentro da janela vs. ocorrências de atraso.</p>
+                </div>
+                <div class="relative h-56 w-full">
+                    <canvas id="chartTransportadoras"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- TABELA DE MONITORAMENTO DE DOCAS E PÁTIO -->
+        <section class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
+            <div class="p-6 border-b border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                    <h2 class="text-base font-bold text-white">Monitoramento de Docas & Status de Descarga</h2>
+                    <p class="text-xs text-slate-400">Clique em "Avançar Etapa" para simular o fluxo operacional até a liberação do material.</p>
+                </div>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                    <thead class="bg-slate-950/60 text-xs uppercase text-slate-400 border-b border-slate-800">
+                        <tr>
+                            <th class="px-6 py-3">Transportadora</th>
+                            <th class="px-6 py-3">Componente (JIT)</th>
+                            <th class="px-6 py-3">Doca</th>
+                            <th class="px-6 py-3">Janela / Atraso</th>
+                            <th class="px-6 py-3">Status Atual</th>
+                            <th class="px-6 py-3 text-right">Ação Operacional</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabela-cargas" class="divide-y divide-slate-800/80">
+                        <!-- Linhas geradas via JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // DADOS INICIAIS REALISTAS (SETOR AUTOMOTIVO)
+        const dadosIniciais = [
+            { id: 101, transportadora: "TransAuto Logística", componente: "Conjunto Suspensão Dianteira", doca: "Doca 02 (Montagem Final)", atraso: 0, tempoDoca: 32, status: "Liberado" },
+            { id: 102, transportadora: "CargoLine Supply", componente: "Chicotes Elétricos Principais", doca: "Doca 04 (Sequenciado)", atraso: 45, tempoDoca: 58, status: "Em Descarga" },
+            { id: 103, transportadora: "Expresso Rodoviário SP", componente: "Painéis de Instrumentos", doca: "Doca 04 (Sequenciado)", atraso: 5, tempoDoca: 28, status: "Liberado" },
+            { id: 104, transportadora: "FastTrack Cargas", componente: "Estampados Laterais", doca: "Doca 01 (Estamparia)", atraso: 60, tempoDoca: 70, status: "No Pátio" },
+            { id: 105, transportadora: "TransAuto Logística", componente: "Transmissão Automática", doca: "Doca 03 (Powertrain)", atraso: 0, tempoDoca: 40, status: "Em Descarga" }
+        ];
+
+        let cargas = JSON.parse(localStorage.getItem('cargas_jit')) || [...dadosIniciais];
+        let chartInstance = null;
+
+        function salvarDados() {
+            localStorage.setItem('cargas_jit', JSON.stringify(cargas));
+        }
+
+        function resetarDados() {
+            cargas = [...dadosIniciais];
+            salvarDados();
+            atualizarTela();
+        }
+
+        // AVANÇAR STATUS NA OPERAÇÃO
+        function avancarStatus(id) {
+            const item = cargas.find(c => c.id === id);
+            if (!item) return;
+
+            if (item.status === "No Pátio") item.status = "Em Descarga";
+            else if (item.status === "Em Descarga") item.status = "Liberado";
+
+            salvarDados();
+            atualizarTela();
+        }
+
+        // ADICIONAR NOVO CHECK-IN
+        document.getElementById('checkin-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const atrasoVal = parseInt(document.getElementById('atraso').value) || 0;
+            
+            const novaCarga = {
+                id: Date.now(),
+                transportadora: document.getElementById('transportadora').value,
+                componente: document.getElementById('componente').value,
+                doca: document.getElementById('doca').value,
+                atraso: atrasoVal,
+                tempoDoca: 35 + Math.floor(atrasoVal * 0.4),
+                status: "No Pátio"
+            };
+
+            cargas.unshift(novaCarga);
+            salvarDados();
+            document.getElementById('componente').value = '';
+            document.getElementById('atraso').value = '0';
+            atualizarTela();
+        });
+
+        // CALCULAR KPIS E ATUALIZAR TABELA E GRÁFICO
+        function atualizarTela() {
+            const total = cargas.length;
+            const noPrazo = cargas.filter(c => c.atraso <= 15).length;
+            const otif = total > 0 ? Math.round((noPrazo / total) * 100) : 100;
+            const tempoMedio = total > 0 ? Math.round(cargas.reduce((acc, c) => acc + c.tempoDoca, 0) / total) : 0;
+            const ativos = cargas.filter(c => c.status !== "Liberado").length;
+            const criticos = cargas.filter(c => c.atraso > 30 && c.status !== "Liberado").length;
+
+            document.getElementById('kpi-otif').textContent = `${otif}%`;
+            document.getElementById('kpi-otif').className = `text-3xl font-extrabold ${otif >= 80 ? 'text-emerald-400' : 'text-amber-400'}`;
+            document.getElementById('kpi-tempo').textContent = `${tempoMedio} min`;
+            document.getElementById('kpi-ativos').textContent = ativos;
+            document.getElementById('kpi-criticos').textContent = criticos;
+
+            // Renderizar Tabela
+            const tbody = document.getElementById('tabela-cargas');
+            tbody.innerHTML = '';
+
+            cargas.forEach(c => {
+                let badgeAtraso = `<span class="px-2 py-0.5 rounded text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">No Prazo (${c.atraso}m)</span>`;
+                if (c.atraso > 30) {
+                    badgeAtraso = `<span class="px-2 py-0.5 rounded text-xs font-bold bg-rose-500/10 text-rose-400 border border-rose-500/30 animate-pulse">Crítico (+${c.atraso}m)</span>`;
+                } else if (c.atraso > 15) {
+                    badgeAtraso = `<span class="px-2 py-0.5 rounded text-xs font-medium bg-amber-500/10 text-amber-400 border border-amber-500/20">Alerta (+${c.atraso}m)</span>`;
+                }
+
+                let statusBadge = '';
+                if (c.status === 'No Pátio') statusBadge = `<span class="text-amber-400 font-semibold">● No Pátio</span>`;
+                if (c.status === 'Em Descarga') statusBadge = `<span class="text-blue-400 font-semibold">● Em Descarga</span>`;
+                if (c.status === 'Liberado') statusBadge = `<span class="text-emerald-400 font-semibold">✓ Liberado</span>`;
+
+                const acaoBtn = c.status !== 'Liberado'
+                    ? `<button onclick="avancarStatus(${c.id})" class="px-3 py-1 rounded bg-slate-800 hover:bg-blue-600 text-xs font-semibold text-white border border-slate-700 transition">Avançar Etapa →</button>`
+                    : `<span class="text-xs text-slate-500">Concluído</span>`;
+
+                tbody.innerHTML += `
+                    <tr class="hover:bg-slate-800/40 transition">
+                        <td class="px-6 py-4 font-semibold text-white">${c.transportadora}</td>
+                        <td class="px-6 py-4 text-slate-300">${c.componente}</td>
+                        <td class="px-6 py-4 text-slate-400 text-xs">${c.doca}</td>
+                        <td class="px-6 py-4">${badgeAtraso}</td>
+                        <td class="px-6 py-4 text-xs">${statusBadge}</td>
+                        <td class="px-6 py-4 text-right">${acaoBtn}</td>
+                    </tr>
+                `;
+            });
+
+            atualizarGrafico();
+        }
+
+        function atualizarGrafico() {
+            const transportadoras = [...new Set(cargas.map(c => c.transportadora))];
+            const noPrazoData = transportadoras.map(t => cargas.filter(c => c.transportadora === t && c.atraso <= 15).length);
+            const atrasadoData = transportadoras.map(t => cargas.filter(c => c.transportadora === t && c.atraso > 15).length);
+
+            const ctx = document.getElementById('chartTransportadoras').getContext('2d');
+            if (chartInstance) chartInstance.destroy();
+
+            chartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: transportadoras,
+                    datasets: [
+                        { label: 'Dentro da Janela (OTIF)', data: noPrazoData, backgroundColor: '#10b981', borderRadius: 4 },
+                        { label: 'Com Atraso (>15m)', data: atrasadoData, backgroundColor: '#f43f5e', borderRadius: 4 }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { stacked: true, ticks: { color: '#94a3b8' }, grid: { display: false } },
+                        y: { stacked: true, beginAtZero: true, ticks: { color: '#94a3b8', stepSize: 1 }, grid: { color: '#1e293b' } }
+                    },
+                    plugins: {
+                        legend: { labels: { color: '#cbd5e1', font: { size: 11 } } }
+                    }
+                }
+            });
+        }
+
+        atualizarTela();
+    </script>
+</body>
+</html>
