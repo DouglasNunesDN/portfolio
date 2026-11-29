@@ -198,15 +198,19 @@
                 titulo: "Torre de Controle Logística JIT",
                 categoria: "hibrido",
                 categoriaLabel: "Híbrido (ADS + BI)",
-                status: "Em Desenvolvimento (Protótipo 01)",
+                status: "Ativo • Protótipo 01",
                 statusColor: "text-amber-400 bg-amber-400/10 border-amber-400/20",
                 resumo: "Sistema web de check-in de docas integrado a um dashboard em tempo real para monitoramento de OTIF e risco de parada de linha.",
                 problema: "Atrasos no descarregamento de componentes críticos geram gargalos de doca e risco de ruptura no abastecimento Just-in-Time.",
                 solucao: "Aplicação web para registro de eventos de pátio (chegada, doca, liberação) alimentando um painel analítico com alertas automáticos.",
                 tags: ["Python", "PostgreSQL", "Power BI", "Tailwind"],
-                embedDemo: `<div class="p-4 bg-slate-950 rounded-lg border border-slate-800 text-center text-sm text-slate-400">
-                                <p class="font-semibold text-slate-200 mb-1">Área reservada para o iframe do Dashboard / Live Demo</p>
-                                <p>Assim que publicarmos o backend e o Power BI, a versão interativa rodará aqui dentro.</p>
+                embedDemo: `<div class="space-y-3">
+                                <div class="flex justify-end">
+                                    <a href="torre-jit.html" target="_blank" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition">
+                                        Abrir em Tela Cheia ↗
+                                    </a>
+                                </div>
+                                <iframe src="torre-jit.html" class="w-full h-[500px] rounded-xl border border-slate-700 bg-slate-950"></iframe>
                             </div>`
             },
             {
