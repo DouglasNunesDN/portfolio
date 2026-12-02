@@ -1,0 +1,28 @@
+name: Manter Supabase Ativo (Keep-Alive)
+
+on:
+  schedule:
+    # Executa automaticamente às 09:00 UTC (06:00 Brasília) a cada 5 dias
+    - cron: '0 9 */5 * *'
+  # Permite rodar manualmente pela aba "Actions" do GitHub para testar
+  workflow_dispatch:
+
+jobs:
+  ping-supabase:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consultar API REST do Supabase (cargas_jit)
+        run: |
+          STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
+            "https://icxgaagnnatvfttvmoiy.supabase.co/rest/v1/cargas_jit?select=id&limit=1" \
+            -H "apikey: ${{ secrets.SUPABASE_ANON_KEY }}" \
+            -H "Authorization: Bearer ${{ secrets.SUPABASE_ANON_KEY }}")
+          
+          echo "Código de resposta HTTP: $STATUS"
+          
+          if [ "$STATUS" -ne 200 ]; then
+            echo "Falha ao pingar o Supabase. Verifique a chave SUPABASE_ANON_KEY."
+            exit 1
+          fi
+          
+          echo "Ping realizado com sucesso! Contador de inatividade reiniciado."
