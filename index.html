@@ -1,362 +1,389 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Douglas Nunes | Logística Automotiva, ADS, Automação & BI</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Fonte Inter -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        .glass-card {
-            background: rgba(30, 41, 59, 0.7);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Douglas Nunes | Engenharia de Software, Automação & Logística</title>
+  <meta name="description" content="Portfólio de Douglas Nunes — Mais de 30 anos de experiência em Transporte e Logística Automotiva unidos à Engenharia de Software (ADS), RPA e Business Intelligence." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
 </head>
-<body class="bg-slate-950 text-slate-100 antialiased selection:bg-blue-600 selection:text-white">
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
 
-    <!-- NAVBAR -->
-    <header class="fixed w-full top-0 z-50 glass-card border-b border-slate-800">
-        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="#" class="font-bold text-lg tracking-tight text-white flex items-center gap-2">
-                <span class="w-3 h-3 rounded-full bg-blue-500 animate-pulse"></span>
-                DOUGLAS <span class="text-blue-400">NUNES</span>.dev
-            </a>
-            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
-                <a href="#sobre" class="hover:text-blue-400 transition">Trajetória</a>
-                <a href="#projetos" class="hover:text-blue-400 transition">Protótipos & Cases</a>
-                <a href="#stack" class="hover:text-blue-400 transition">Stack Técnica</a>
-                <a href="#contato" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white transition">Contato</a>
-            </nav>
-        </div>
-    </header>
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 font-bold text-lg tracking-tight text-white">
+        <span class="w-8 h-8 rounded-lg bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center text-emerald-400 font-extrabold text-sm">DN</span>
+        <span>douglasnunes<span class="text-emerald-400">.dev.br</span></span>
+      </a>
 
-    <!-- HERO SECTION -->
-    <section id="sobre" class="pt-32 pb-20 px-6 max-w-6xl mx-auto">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-950/80 border border-blue-800/60 text-blue-300 text-xs font-semibold mb-6">
-            <!-- Ícone Truck SVG -->
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
-            +30 Anos em Logística & Supply Chain | Setor Automotivo
-        </div>
-        
-        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white leading-tight max-w-4xl">
-            Unindo a operação real da <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Logística Automotiva</span> com Engenharia de Software, Automação e Dados.
-        </h1>
-        
-        <p class="mt-6 text-lg text-slate-400 max-w-2xl leading-relaxed">
-            Graduado em <strong>Análise e Desenvolvimento de Sistemas</strong> e especialista em <strong>Business Intelligence & Data Analytics</strong>. Transformo gargalos operacionais de transporte e cadeia de suprimentos em sistemas eficientes, <strong>automatizo atividades administrativas repetitivas</strong> e gero inteligência de dados para tomada de decisão.
-        </p>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#sobre" class="hover:text-white transition-colors">Trajetória</a>
+        <a href="#competencias" class="hover:text-white transition-colors">Stack & BI</a>
+        <a href="#projetos" class="hover:text-white transition-colors">Protótipos</a>
+        <a href="#contato" class="hover:text-white transition-colors">Contato</a>
+      </nav>
 
-        <div class="mt-8 flex flex-wrap gap-4">
-            <a href="#projetos" class="px-6 py-3 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold flex items-center gap-2 transition shadow-lg shadow-blue-600/20">
-                Explorar Protótipos
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></svg>
-            </a>
-            <a href="https://www.linkedin.com/in/douglas-nunes-83674590/" target="_blank" class="px-6 py-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold flex items-center gap-2 transition border border-slate-700">
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-                LinkedIn
-            </a>
-            <a href="https://github.com/DouglasNunesDN" target="_blank" class="px-6 py-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold flex items-center gap-2 transition border border-slate-700">
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                GitHub
-            </a>
-        </div>
-
-        <!-- MÉTRICAS DE AUTORIDADE -->
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-10 border-t border-slate-800/80">
-            <div>
-                <p class="text-3xl font-extrabold text-white">+30</p>
-                <p class="text-sm text-slate-400 mt-1">Anos em Transporte e Logística</p>
-            </div>
-            <div>
-                <p class="text-3xl font-extrabold text-blue-400">Automotivo</p>
-                <p class="text-sm text-slate-400 mt-1">Vivência em Montadora (JIT/JIS)</p>
-            </div>
-            <div>
-                <p class="text-3xl font-extrabold text-white">ADS & RPA</p>
-                <p class="text-sm text-slate-400 mt-1">Sistemas & Automação de Rotinas</p>
-            </div>
-            <div>
-                <p class="text-3xl font-extrabold text-cyan-400">BI & Data</p>
-                <p class="text-sm text-slate-400 mt-1">ETL, SQL, Python & Dashboards</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- SEÇÃO DE PROJETOS COM FILTRO DINÂMICO -->
-    <section id="projetos" class="py-20 px-6 bg-slate-900/50 border-y border-slate-800/80">
-        <div class="max-w-6xl mx-auto">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-                <div>
-                    <h2 class="text-3xl font-bold text-white">Laboratório de Protótipos & Cases</h2>
-                    <p class="text-slate-400 mt-2">Projetos práticos aplicando desenvolvimento, automação e análise de dados em cenários reais de logística.</p>
-                </div>
-
-                <!-- BOTÕES DE FILTRO -->
-                <div class="flex flex-wrap gap-2" id="filter-buttons">
-                    <button onclick="filterProjects('todos')" class="filter-btn active px-4 py-2 rounded-lg text-sm font-medium bg-blue-600 text-white transition" data-filter="todos">Todos</button>
-                    <button onclick="filterProjects('hibrido')" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 transition" data-filter="hibrido">Híbridos (ADS + BI)</button>
-                    <button onclick="filterProjects('ads')" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 transition" data-filter="ads">Sistemas & Automação</button>
-                    <button onclick="filterProjects('bi')" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 transition" data-filter="bi">BI & Analytics</button>
-                </div>
-            </div>
-
-            <!-- GRID DE CARDS (Renderizado via JavaScript) -->
-            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- Os projetos serão injetados aqui pelo JS abaixo -->
-            </div>
-        </div>
-    </section>
-
-    <!-- STACK TECNOLÓGICA -->
-    <section id="stack" class="py-20 px-6 max-w-6xl mx-auto">
-        <h2 class="text-3xl font-bold text-white mb-10">Competências & Ferramentas</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <!-- Pilar 1 -->
-            <div class="glass-card p-6 rounded-xl">
-                <div class="w-10 h-10 rounded-lg bg-blue-500/10 text-blue-400 flex items-center justify-center mb-4">
-                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-                </div>
-                <h3 class="text-lg font-bold text-white mb-2">Desenvolvimento & Automação</h3>
-                <p class="text-sm text-slate-400 mb-4">Construção de aplicações web, APIs, bancos relacionais e automação de rotinas administrativas repetitivas.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-medium">
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Python (Automação/RPA)</span>
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Power Automate / VBA</span>
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">JavaScript / Node.js</span>
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">PostgreSQL / SQL</span>
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">HTML5 / Tailwind</span>
-                </div>
-            </div>
-
-            <!-- Pilar 2 -->
-            <div class="glass-card p-6 rounded-xl">
-                <div class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center mb-4">
-                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
-                </div>
-                <h3 class="text-lg font-bold text-white mb-2">BI & Data Analytics</h3>
-                <p class="text-sm text-slate-400 mb-4">Extração, tratamento (ETL), modelagem dimensional e visualização estratégica.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-medium">
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Power BI (DAX / M)</span>
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Pandas / NumPy</span>
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Looker Studio</span>
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Modelagem Star Schema</span>
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">KPIs Logísticos</span>
-                </div>
-            </div>
-
-            <!-- Pilar 3 -->
-            <div class="glass-card p-6 rounded-xl">
-                <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-4">
-                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
-                </div>
-                <h3 class="text-lg font-bold text-white mb-2">Domínio de Negócio</h3>
-                <p class="text-sm text-slate-400 mb-4">Mais de três décadas vivenciando o chão de fábrica, pátios, backoffice e rodovias.</p>
-                <div class="flex flex-wrap gap-2 text-xs font-medium">
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Supply Chain Automotivo</span>
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">JIT / JIS & Milk-Run</span>
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Gestão de Frota & TCO</span>
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">OTIF & Lead Time</span>
-                    <span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300">Auditoria de Fretes</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER / CONTATO -->
-    <footer id="contato" class="py-12 px-6 border-t border-slate-800 text-center">
-        <div class="max-w-2xl mx-auto">
-            <h3 class="text-2xl font-bold text-white">Vamos conversar sobre Dados, Sistemas, Automação e Logística?</h3>
-            <p class="text-slate-400 mt-2 text-sm">Portfólio em evolução contínua — novos protótipos adicionados regularmente.</p>
-            <div class="mt-6 flex justify-center gap-4">
-                <a href="mailto:contato@douglasnunes.dev.br" class="px-5 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition">
-                    Enviar E-mail
-                </a>
-            </div>
-            <p class="text-slate-600 text-xs mt-10">© 2026 Douglas Nunes — Desenvolvido com foco em Engenharia de Software, Automação & Inteligência de Dados.</p>
-        </div>
-    </footer>
-
-    <!-- MODAL PARA VISUALIZAR DETALHES / PROTÓTIPO AO VIVO -->
-    <div id="project-modal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-3xl w-full p-6 md:p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
-            <button onclick="closeModal()" class="absolute top-5 right-5 text-slate-400 hover:text-white transition" aria-label="Fechar">
-                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-            </button>
-            <div id="modal-content"></div>
-        </div>
+      <div class="flex items-center gap-3">
+        <a href="https://github.com/DouglasNunesDN" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-semibold text-slate-200 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+      </div>
     </div>
+  </header>
 
-    <!-- LÓGICA JAVASCRIPT (Dados dos Protótipos + Filtros + Modal) -->
-    <script>
-        const projetos = [
-            {
-                id: 1,
-                titulo: "Torre de Controle Logística JIT",
-                categoria: "hibrido",
-                categoriaLabel: "Híbrido (ADS + BI)",
-                status: "Ativo • Protótipo 01",
-                statusColor: "text-amber-400 bg-amber-400/10 border-amber-400/20",
-                resumo: "Sistema web de check-in de docas integrado a um dashboard em tempo real para monitoramento de OTIF e risco de parada de linha.",
-                problema: "Atrasos no descarregamento de componentes críticos geram gargalos de doca e risco de ruptura no abastecimento Just-in-Time.",
-                solucao: "Aplicação web para registro de eventos de pátio (chegada, doca, liberação) alimentando um painel analítico com alertas automáticos.",
-                tags: ["Python", "PostgreSQL", "Power BI", "Tailwind"],
-                embedDemo: `<div class="space-y-3">
-                                <div class="flex justify-end">
-                                    <a href="torre-jit.html" target="_blank" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition">
-                                        Abrir em Tela Cheia ↗
-                                    </a>
-                                </div>
-                                <iframe src="torre-jit.html" class="w-full h-[500px] rounded-xl border border-slate-700 bg-slate-950"></iframe>
-                            </div>`
-            },
-            {
-                id: 2,
-                titulo: "Automação de Conferência de CT-es e Faturas de Frete",
-                categoria: "ads",
-                categoriaLabel: "Automação & Sistemas",
-                status: "Planejado (Protótipo 02)",
-                statusColor: "text-emerald-400 bg-emerald-400/10 border-emerald-400/20",
-                resumo: "Robô em Python para leitura automática de XMLs de transporte, cruzamento com tabelas de frete e geração de relatório de divergências.",
-                problema: "Conferência manual de dezenas de conhecimentos de transporte (CT-e) e faturas em planilhas consumia horas da equipe administrativa e gerava falhas de auditoria.",
-                solucao: "Script automatizado de extração de XML, validação de regras tributárias/tarifárias e exportação imediata de alertas para pagamento.",
-                tags: ["Python", "Automação Administrativa", "XML / Pandas", "Auditoria"],
-                embedDemo: `<div class="p-4 bg-slate-950 rounded-lg border border-slate-800 text-center text-sm text-slate-400">
-                                <p class="font-semibold text-slate-200 mb-1">Demonstração de Ganho de Produtividade</p>
-                                <p>Comparativo interativo de processamento em lote de arquivos XML (Antes vs. Depois).</p>
-                            </div>`
-            },
-            {
-                id: 3,
-                titulo: "Simulador de Roteirização Milk-Run",
-                categoria: "ads",
-                categoriaLabel: "Automação & Sistemas",
-                status: "Planejado (Protótipo 03)",
-                statusColor: "text-blue-400 bg-blue-400/10 border-blue-400/20",
-                resumo: "Algoritmo de otimização de coleta programada em múltiplos fornecedores automotivos para maximizar ocupação de frota e reduzir frete.",
-                problema: "Fretes dedicados com baixa ocupação volumétrica elevam o custo logístico inbound e aumentam emissões.",
-                solucao: "Motor de cálculo em Python considerando janelas de coleta, cubagem e distância, comparando cenário atual vs. otimizado.",
-                tags: ["Python", "Algoritmos", "API REST", "JavaScript"],
-                embedDemo: `<div class="p-4 bg-slate-950 rounded-lg border border-slate-800 text-center text-sm text-slate-400">
-                                <p class="font-semibold text-slate-200 mb-1">Simulador Interativo em Breve</p>
-                                <p>O visitante poderá selecionar fornecedores e calcular o ganho financeiro na hora.</p>
-                            </div>`
-            },
-            {
-                id: 4,
-                titulo: "Análise de TCO e Manutenção Preditiva de Frota",
-                categoria: "bi",
-                categoriaLabel: "BI & Analytics",
-                status: "Planejado (Protótipo 04)",
-                statusColor: "text-cyan-400 bg-cyan-400/10 border-cyan-400/20",
-                resumo: "Estudo analítico completo de Custo por Km (CPK), consumo de combustível e previsão de manutenção preventiva com base em histórico operacional.",
-                problema: "Manutenções corretivas não planejadas em rodovias impactam o SLA de entrega e elevam o custo operacional.",
-                solucao: "Pipeline ETL em SQL/Python + Dashboard executivo identificando desvios de consumo e padrões de desgaste.",
-                tags: ["SQL", "Power BI", "DAX", "Pandas"],
-                embedDemo: `<div class="p-4 bg-slate-950 rounded-lg border border-slate-800 text-center text-sm text-slate-400">
-                                <p class="font-semibold text-slate-200 mb-1">Relatório Interativo Power BI</p>
-                                <p>Espaço preparado para incorporação pública (Publish to Web).</p>
-                            </div>`
-            },
-            {
-                id: 5,
-                titulo: "Yard Management — Gestão Visual de Pátio",
-                categoria: "hibrido",
-                categoriaLabel: "Híbrido (ADS + BI)",
-                status: "Backlog (Protótipo 05)",
-                statusColor: "text-slate-400 bg-slate-800 border-slate-700",
-                resumo: "Mapa interativo de movimentação de veículos acabados, controle de aging de pátio e formação de cargas para cegonhas.",
-                problema: "Falta de visibilidade em tempo real sobre o status de inspeção e localização física dos veículos prontos para expedição.",
-                solucao: "Interface visual em grid interativo combinada com indicadores de Lead Time de expedição por região.",
-                tags: ["JavaScript", "SQL", "Analytics", "UX Operacional"],
-                embedDemo: `<div class="p-4 bg-slate-950 rounded-lg border border-slate-800 text-center text-sm text-slate-400">
-                                <p class="font-semibold text-slate-200 mb-1">Protótipo de Mapa de Pátio</p>
-                                <p>Simulação visual de movimentação de chassis.</p>
-                            </div>`
-            }
-        ];
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden py-20 sm:py-28 border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Operação Logística Real + Engenharia de Software
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12] mb-6">
+          Transformando décadas de <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">Logística Automotiva</span> em soluções digitais e BI.
+        </h1>
+        <p class="text-lg text-slate-300 leading-relaxed mb-8">
+          Mais de 30 anos de vivência prática em Transporte, Cadeia de Suprimentos JIT/JIS e Gestão de Pátio, agora potencializados por Análise e Desenvolvimento de Sistemas (ADS), Automação (RPA), Bancos de Dados em Nuvem e Power BI.
+        </p>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#projetos" class="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition-colors shadow-lg shadow-emerald-500/20">
+            Explorar Protótipos ao Vivo
+          </a>
+          <a href="#sobre" class="px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold text-sm transition-colors">
+            Conhecer Trajetória
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        function renderProjects(filtro = 'todos') {
-            const grid = document.getElementById('projects-grid');
-            grid.innerHTML = '';
+  <!-- Trajetória / Sobre -->
+  <section id="sobre" class="py-20 border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Perfil Híbrido</span>
+          <h2 class="text-3xl font-bold text-white mt-2 mb-5">Da operação no pátio à arquitetura de dados</h2>
+          <div class="space-y-4 text-slate-300 leading-relaxed">
+            <p>
+              Com mais de três décadas de atuação no setor de Transporte e Logística — incluindo operações críticas no ecossistema automotivo — construí uma visão profunda sobre os gargalos reais de recebimento, janelas <em>Just-in-Time</em> (JIT), auditoria de fretes e indicadores de nível de serviço (OTIF).
+            </p>
+            <p>
+              Ao unir essa bagagem operacional à formação em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong>, desenvolvo ferramentas práticas que eliminam planilhas manuais, integram bancos de dados relacionais na nuvem e entregam visibilidade executiva em tempo real.
+            </p>
+          </div>
+        </div>
 
-            const filtrados = filtro === 'todos' 
-                ? projetos 
-                : projetos.filter(p => p.categoria === filtro);
+        <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+            <div class="text-3xl font-extrabold text-emerald-400 mb-1">+30</div>
+            <div class="text-sm font-medium text-slate-300">Anos em Transporte & Logística</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+            <div class="text-3xl font-extrabold text-cyan-400 mb-1">JIT/JIS</div>
+            <div class="text-sm font-medium text-slate-300">Fluxo Automotivo & Controle de Docas</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+            <div class="text-3xl font-extrabold text-amber-400 mb-1">BI & SQL</div>
+            <div class="text-sm font-medium text-slate-300">Power BI, DAX & PostgreSQL Cloud</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+            <div class="text-3xl font-extrabold text-indigo-400 mb-1">RPA & Web</div>
+            <div class="text-sm font-medium text-slate-300">Automação de Processos & Sistemas</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            filtrados.forEach(proj => {
-                const tagsHtml = proj.tags.map(t => `<span class="px-2.5 py-1 rounded bg-slate-800/90 text-slate-300 text-xs">${t}</span>`).join('');
-                
-                const card = `
-                    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-blue-500/50 transition group">
-                        <div>
-                            <div class="flex items-center justify-between gap-2 mb-4">
-                                <span class="text-xs font-semibold px-2.5 py-1 rounded-full border ${proj.statusColor}">
-                                    ${proj.status}
-                                </span>
-                                <span class="text-xs uppercase tracking-wider text-slate-500 font-bold">${proj.categoriaLabel}</span>
-                            </div>
-                            <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition">${proj.titulo}</h3>
-                            <p class="text-slate-400 text-sm mt-3 leading-relaxed">${proj.resumo}</p>
-                        </div>
+  <!-- Competências -->
+  <section id="competencias" class="py-20 border-b border-slate-800/80 bg-slate-900/30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Competências Técnicas & Negócio</span>
+        <h2 class="text-3xl font-bold text-white mt-2">Pilares de Entrega</h2>
+      </div>
 
-                        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between gap-4">
-                            <div class="flex flex-wrap gap-1.5">${tagsHtml}</div>
-                            <button onclick="openModal(${proj.id})" class="shrink-0 text-sm font-semibold text-blue-400 hover:text-blue-300 flex items-center gap-1">
-                                Detalhes
-                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-                            </button>
-                        </div>
-                    </div>
-                `;
-                grid.innerHTML += card;
-            });
-        }
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Operações & Supply Chain</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Gestão de pátio e docas, sequenciamento JIT/JIS, roteirização Milk-Run, auditoria de CT-e/faturas de frete e gestão de SLA/OTIF com transportadoras.
+          </p>
+        </div>
 
-        function filterProjects(categoria) {
-            document.querySelectorAll('.filter-btn').forEach(btn => {
-                btn.classList.remove('bg-blue-600', 'text-white');
-                btn.classList.add('bg-slate-800', 'text-slate-300');
-                if(btn.dataset.filter === categoria) {
-                    btn.classList.remove('bg-slate-800', 'text-slate-300');
-                    btn.classList.add('bg-blue-600', 'text-white');
-                }
-            });
-            renderProjects(categoria);
-        }
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Business Intelligence & Dados</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Modelagem relacional, ETL com Power Query, medidas DAX, dashboards executivos no Power BI e integração direta via APIs REST e PostgreSQL (Supabase).
+          </p>
+        </div>
 
-        function openModal(id) {
-            const proj = projetos.find(p => p.id === id);
-            const modalContent = document.getElementById('modal-content');
-            modalContent.innerHTML = `
-                <span class="text-xs font-semibold px-2.5 py-1 rounded-full border ${proj.statusColor}">${proj.status}</span>
-                <h2 class="text-2xl font-bold text-white mt-3">${proj.titulo}</h2>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
-                    <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800">
-                        <h4 class="text-xs font-bold uppercase text-rose-400 mb-1">Dor Operacional / Administrativa</h4>
-                        <p class="text-sm text-slate-300">${proj.problema}</p>
-                    </div>
-                    <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800">
-                        <h4 class="text-xs font-bold uppercase text-emerald-400 mb-1">Solução Técnica (ADS, RPA & Dados)</h4>
-                        <p class="text-sm text-slate-300">${proj.solucao}</p>
-                    </div>
-                </div>
-                <div class="mt-4">
-                    <h4 class="text-xs font-bold uppercase text-slate-400 mb-2">Ambiente Interativo / Protótipo</h4>
-                    ${proj.embedDemo}
-                </div>
-            `;
-            document.getElementById('project-modal').classList.remove('hidden');
-        }
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+          <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Desenvolvimento & Automação</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Aplicações web responsivas (HTML5, Tailwind CSS, JavaScript), integração de sistemas via API, automação de rotinas administrativas (RPA) e CI/CD com GitHub e Vercel.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        function closeModal() {
-            document.getElementById('project-modal').classList.add('hidden');
-        }
+  <!-- Protótipos Práticos -->
+  <section id="projetos" class="py-20 border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Laboratório Prático</span>
+        <h2 class="text-3xl font-bold text-white mt-2">Protótipos Funcionais</h2>
+        <p class="text-slate-400 mt-2">Soluções reais desenvolvidas para resolver dores críticas da operação logística.</p>
+      </div>
 
-        renderProjects();
-    </script>
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Card 01: ATIVO -->
+        <div class="flex flex-col justify-between rounded-2xl bg-slate-900 border border-emerald-500/40 p-6 shadow-lg shadow-emerald-950/20">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 text-xs font-semibold">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                Ativo • Protótipo 01
+              </span>
+              <span class="text-xs font-mono text-slate-400">Web + SQL + BI</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Torre de Controle Logística JIT</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">
+              Sistema operacional em tempo real conectado ao PostgreSQL (Supabase) para monitoramento de janelas JIT/JIS, cálculo automático de OTIF, alertas de doca, exportação Excel e painel executivo no Power BI.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-6">
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 text-xs">JavaScript</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 text-xs">Supabase PostgreSQL</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 text-xs">Power BI + DAX</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2.5 pt-4 border-t border-slate-800">
+            <button onclick="openModal('modal-prototipo-01')"
+                    class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition-colors cursor-pointer">
+              Abrir Sistema & BI
+            </button>
+            <a href="./torre-jit.html" target="_blank" title="Abrir em nova aba"
+               class="p-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 transition-colors">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 02: Em Desenvolvimento -->
+        <div class="flex flex-col justify-between rounded-2xl bg-slate-900/60 border border-slate-800 p-6">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 text-xs font-semibold">
+                Em Breve • Protótipo 02
+              </span>
+              <span class="text-xs font-mono text-slate-500">RPA + XML</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Auditoria Automática de CT-e e Fretes</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-4">
+              Leitura automatizada de arquivos XML de transporte para confronto tarifário, identificação de cobranças indevidas de pedágio/gris e geração de relatórios de divergência.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-6">
+              <span class="px-2 py-0.5 rounded bg-slate-800/80 text-slate-400 text-xs">Parser XML</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800/80 text-slate-400 text-xs">Automação RPA</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800/80 text-slate-400 text-xs">Auditoria Fiscal</span>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-800/80">
+            <span class="inline-flex w-full items-center justify-center px-4 py-2.5 rounded-xl bg-slate-800/60 text-slate-500 font-semibold text-sm cursor-not-allowed">
+              Em Desenvolvimento
+            </span>
+          </div>
+        </div>
+
+        <!-- Card 03: Planejado -->
+        <div class="flex flex-col justify-between rounded-2xl bg-slate-900/60 border border-slate-800 p-6">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 text-xs font-semibold">
+                Roadmap • Protótipo 03
+              </span>
+              <span class="text-xs font-mono text-slate-500">Otimização</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Simulador de Roteirização Milk-Run</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-4">
+              Planejamento de janelas de coleta programada em fornecedores automotivos com cálculo interativo de ocupação de frota, cubagem e redução de custo por km rodado.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-6">
+              <span class="px-2 py-0.5 rounded bg-slate-800/80 text-slate-400 text-xs">Algoritmos</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800/80 text-slate-400 text-xs">Cubagem</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800/80 text-slate-400 text-xs">Custos Logísticos</span>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-800/80">
+            <span class="inline-flex w-full items-center justify-center px-4 py-2.5 rounded-xl bg-slate-800/60 text-slate-500 font-semibold text-sm cursor-not-allowed">
+              Em Planejamento
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Conexão Profissional</span>
+      <h2 class="text-3xl font-bold text-white mt-2 mb-4">Vamos conversar sobre Logística, Dados ou Tecnologia?</h2>
+      <p class="text-slate-400 mb-8 max-w-xl mx-auto">
+        Disponível para projetos de melhoria contínua, análise de operações logísticas, desenvolvimento de dashboards gerenciais e automação de processos.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="https://github.com/DouglasNunesDN" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white font-semibold text-sm transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub (DouglasNunesDN)
+        </a>
+        <a href="mailto:contato@douglasnunes.dev.br"
+           class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition-colors">
+          Enviar E-mail
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-4">
+      © 2026 Douglas Nunes • douglasnunes.dev.br — Engenharia de Software, Automação & Logística.
+    </div>
+  </footer>
+
+  <!-- Modal Protótipo 01 (Sistema Web + Power BI) -->
+  <div id="modal-prototipo-01" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/85 backdrop-blur-sm p-3 sm:p-6">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl w-full max-w-6xl max-h-[92vh] flex flex-col shadow-2xl overflow-hidden">
+      
+      <!-- Cabeçalho do Modal -->
+      <div class="px-5 py-4 border-b border-slate-800 flex items-center justify-between gap-4 bg-slate-900 shrink-0">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-xs font-semibold">Protótipo 01 • Em Produção</span>
+            <span class="text-xs text-slate-400">PostgreSQL Cloud + Power BI</span>
+          </div>
+          <h3 class="text-lg sm:text-xl font-bold text-white mt-1">Torre de Controle Logística JIT — Operação & BI</h3>
+        </div>
+        <button onclick="closeModal('modal-prototipo-01')" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Conteúdo Rolável do Modal -->
+      <div class="p-5 sm:p-6 overflow-y-auto space-y-8">
+        
+        <!-- Parte 1: Aplicação Operacional ao Vivo -->
+        <div>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">1. Aplicação Operacional • Tempo Real</span>
+              <h4 class="text-base font-bold text-white">Sistema Web de Monitoramento de Cargas e Docas</h4>
+            </div>
+            <a href="./torre-jit.html" target="_blank"
+               class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300">
+              Abrir em tela cheia
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>
+
+          <div class="rounded-xl overflow-hidden border border-slate-700 bg-slate-950 h-[520px]">
+            <iframe src="./torre-jit.html" class="w-full h-full border-0" title="Torre de Controle Logística JIT"></iframe>
+          </div>
+        </div>
+
+        <!-- Parte 2: Dashboard Executivo Power BI -->
+        <div class="pt-6 border-t border-slate-800">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-amber-400">2. Business Intelligence • Power BI + PostgreSQL</span>
+              <h4 class="text-base font-bold text-white">Painel Executivo JIT / JIS (Conectado via API REST)</h4>
+            </div>
+            <a href="https://github.com/DouglasNunesDN/portfolio/raw/main/torre-controle-jit.pbix"
+               download="torre-controle-jit.pbix"
+               class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm transition-colors shrink-0">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+              </svg>
+              Baixar Projeto (.pbix)
+            </a>
+          </div>
+
+          <div class="rounded-xl overflow-hidden border border-slate-700 bg-slate-950 shadow-xl">
+            <a href="./dashboard-torre-jit.png" target="_blank" title="Clique para ampliar o dashboard em alta resolução">
+              <img src="./dashboard-torre-jit.png"
+                   alt="Dashboard Executivo Torre de Controle Logística JIT no Power BI"
+                   class="w-full h-auto object-cover hover:opacity-95 transition-opacity" />
+            </a>
+          </div>
+          <p class="text-xs text-slate-400 mt-2 text-right">
+            Clique na imagem para ampliar em alta resolução • Base integrada ao Supabase PostgreSQL
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts do Modal -->
+  <script>
+    function openModal(id) {
+      const modal = document.getElementById(id);
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function closeModal(id) {
+      const modal = document.getElementById(id);
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+    }
+
+    // Fechar ao clicar fora do conteúdo do modal
+    document.addEventListener('click', function (e) {
+      if (e.target.id && e.target.id.startsWith('modal-')) {
+        closeModal(e.target.id);
+      }
+    });
+
+    // Fechar com a tecla ESC
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        document.querySelectorAll('[id^="modal-"]').forEach(modal => {
+          closeModal(modal.id);
+        });
+      }
+    });
+  </script>
 </body>
 </html>
